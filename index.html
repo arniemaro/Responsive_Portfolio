@@ -1,1 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arnie Maro — IT Student Portfolio</title>
+  <meta name="description" content="Arnie Maro, 3rd Year IT Diploma student — portfolio home page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="editor-window">
+    <div class="chrome-bar">
+      <span class="dot dot-red" aria-hidden="true"></span>
+      <span class="dot dot-yellow" aria-hidden="true"></span>
+      <span class="dot dot-green" aria-hidden="true"></span>
+      <span class="chrome-path">arnie-maro / portfolio</span>
+    </div>
+    <nav class="tab-bar" aria-label="Site navigation">
+      <a href="index.html" class="tab"><span class="tab-icon">●</span>home.html</a>
+      <a href="about.html" class="tab">about.html</a>
+      <a href="contact.html" class="tab">contact.html</a>
+    </nav>
 
+    <main>
+      <section class="pane">
+        <span class="eyebrow">home.html</span>
+        <h1 class="title">Hi, I'm <span class="accent">Arnie Maro</span>.</h1>
+        <p class="lede">A 3rd Year IT Diploma student who likes turning ideas into working software — and occasionally into portfolio sites shaped like code editors.</p>
+
+        <div class="code-block" data-typing-block aria-hidden="false">
+          <div class="code-line"><span class="tok-kw">const</span> <span class="tok-fn">developer</span> <span class="tok-punct">=</span> <span class="tok-punct">{</span></div>
+          <div class="code-line">&nbsp;&nbsp;name<span class="tok-punct">:</span> <span class="tok-str">"Arnie Maro"</span><span class="tok-punct">,</span></div>
+          <div class="code-line">&nbsp;&nbsp;program<span class="tok-punct">:</span> <span class="tok-str">"Diploma in Information Technology"</span><span class="tok-punct">,</span></div>
+          <div class="code-line">&nbsp;&nbsp;year<span class="tok-punct">:</span> <span class="tok-str">"3rd Year"</span><span class="tok-punct">,</span></div>
+          <div class="code-line">&nbsp;&nbsp;status<span class="tok-punct">:</span> <span class="tok-str">"open to internships"</span><span class="tok-punct">,</span></div>
+          <div class="code-line">&nbsp;&nbsp;focus<span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"web dev"</span><span class="tok-punct">,</span> <span class="tok-str">"networking"</span><span class="tok-punct">,</span> <span class="tok-str">"databases"</span><span class="tok-punct">]</span></div>
+          <div class="code-line"><span class="tok-punct">};</span><span class="cursor" aria-hidden="true">&nbsp;</span></div>
+        </div>
+
+        <div class="tag-row">
+          <a href="about.html" class="btn btn-primary">Read about.html</a>
+          <a href="contact.html" class="btn btn-ghost">Say hello</a>
+        </div>
+      </section>
+
+      <section class="pane">
+        <h2 class="section-title"><span class="punct">&lt;</span>featured-projects<span class="punct">/&gt;</span></h2>
+        <div class="grid">
+          <article class="card">
+            <span class="card-file">01_library-system.md</span>
+            <h3>Library Management System</h3>
+            <p>A desktop app for issuing, returning, and tracking books, built as a diploma coursework project. Handles overdue fines and member records.</p>
+            <div class="tag-row">
+              <span class="tag">Java</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Swing</span>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card-file">02_event-finder.md</span>
+            <h3>Campus Event Finder</h3>
+            <p>A small web app where students browse and RSVP to campus events. Focused on a clean, mobile-friendly interface.</p>
+            <div class="tag-row">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card-file">03_network-monitor.md</span>
+            <h3>Network Monitoring Dashboard</h3>
+            <p>A lightweight script and dashboard that pings devices on a LAN and flags ones that go offline — built for a networking module.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Sockets</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+        </div>
+        <p style="margin-top:1.4rem;">
+          <em style="color:var(--text-dim); font-family: var(--mono); font-size:0.82rem;">
+            Note: project details above are placeholders — swap in your real project names, stacks, and links.
+          </em>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span data-year></span> Arnie Maro · built with vanilla HTML, CSS &amp; JS</span>
+      <span class="status">no frameworks used</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
